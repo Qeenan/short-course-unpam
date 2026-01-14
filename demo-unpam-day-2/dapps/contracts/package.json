@@ -8,7 +8,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Qeenan/avalanche-fullstack-dapps.git"
+    "url": ""
   },
   "keywords": [
     "smart",
@@ -18,9 +18,9 @@
   "author": "Maikah Qeenan",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/Qeenan/avalanche-fullstack-dapps/issues"
+    "url": ""
   },
-  "homepage": "https://github.com/Qeenan/avalanche-fullstack-dapps/tree/main#readme",
+  "homepage": "",
   "devDependencies": {
     "@nomicfoundation/hardhat-ignition": "^0.15.0",
     "@nomicfoundation/hardhat-ignition-viem": "^0.15.0",
