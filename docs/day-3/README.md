@@ -216,6 +216,9 @@ Hal penting yang perlu diingat:
 cd apps/frontend
 npm install
 npm run dev
+cd my-app
+npm install wagmi viem @tanstack/react-query
+npm install @walletconnect/ethereum-provider
 ```
 
 Akses:
